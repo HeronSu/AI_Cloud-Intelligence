@@ -80,7 +80,7 @@
 
 - 当前主流发行版本的Linux系统
     - RedHat系：RHEL，CentOS、CentOS Stream，Fedora，Rocky Linux，
-> 	Rocky Linux在CentOS 8 停止维护后，由原 CentOS 创始人发起的与RHEL完全兼容的开源替代方案，可以被视为当时的CentOS
+    > Rocky Linux在CentOS 8 停止维护后，由原 CentOS 创始人发起的与RHEL完全兼容的开源替代方案，可以被视为当时的CentOS
     - Debian系：Debian，Ubuntu，
     - SUSE 系：openSUSE（SUSE 的社区版），SLES \(SUSE Linux Enterprise Server\)
     - 华为：EulerOS、OpenEuler
