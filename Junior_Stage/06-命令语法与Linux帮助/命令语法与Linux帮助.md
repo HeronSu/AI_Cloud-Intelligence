@@ -141,7 +141,7 @@ The table below shows the section numbers of the manual followed by the types of
 ```
 
 >[!note]
->并不是每一个章节，都需要我们去关注，通常查询命令帮助，主要是第一和第八章节，其他的基本上不会涉及到
+>并不是每一个章节，都需要我们去关注，通常查询命令帮助，主要是第一（命令帮助），第五（具体文件帮助，例如`/etc/passwd`）和第八章节（超级管理员帮助），其他的基本上不会涉及到
 
 ![[Pasted image 20260914203006.png|369]]
 
