@@ -1,3 +1,4 @@
+[🏠 返回本阶段首页](../../01-Linux-Cloud-Ops-Junior.md#️-本阶段主要学习内容) / [📁 返回文件管理与文件系统](../Indexes/02-文件管理与文件系统.md)
 # Linux语法三要素
 
 ## 三要素
@@ -19,7 +20,7 @@ ls -la
 ls --help #代表一个整体，不可拆分
 ```
 
-![[Pasted image 20260914202522.png]]
+![[Pasted image 20260914202522.png]](assets/Pasted%20image%2020260914202522.png)
 
 > [!caution]
 > 注意事项
@@ -97,12 +98,12 @@ Usage: passwd [OPTION...] <accountName>
 > [!tip]
 > 这些man帮助手册本质上都是一堆压缩文件，在**`/usr/share/man`**目录下
 
-![[Pasted image 20260914202916.png]]
+![[Pasted image 20260914202916.png]](assets/Pasted%20image%2020260914202916.png)
 
 - 下面呈现了各种命令的帮助手册文件
-![[Pasted image 20260914202926.png]]
+![[Pasted image 20260914202926.png]](assets/Pasted%20image%2020260914202926.png)
 
-![[Pasted image 20260914202933.png]]
+![[Pasted image 20260914202933.png]](assets/Pasted%20image%2020260914202933.png)
 
 
 ```bash
@@ -143,10 +144,10 @@ The table below shows the section numbers of the manual followed by the types of
 >[!note]
 >并不是每一个章节，都需要我们去关注，通常查询命令帮助，主要是第一（命令帮助），第五（具体文件帮助，例如`/etc/passwd`）和第八章节（超级管理员帮助），其他的基本上不会涉及到
 
-![[Pasted image 20260914203006.png|369]]
+![[Pasted image 20260914203006.png|369]](assets/Pasted%20image%2020260914203006.png)
 
 
-![[Pasted image 20260914203059.png|677]]
+![[Pasted image 20260914203059.png|677]](assets/Pasted%20image%2020260914203059.png)
 
 > [!tip]
 > `man`帮助手册中是针对不同人群去查看的，有的是给用户看的，有的是给开发者看的，此处不做过多解释
@@ -154,7 +155,7 @@ The table below shows the section numbers of the manual followed by the types of
   
 
 - 以`date`命令为例，查看`man`帮助手册
-![[Pasted image 20260914203909.png|673]]
+![[Pasted image 20260914203909.png|673]](assets/Pasted%20image%2020260914203909.png)
 
 - `NAME`：解释该命令是用来干什么的。用来打印或者设置系统时间和日期
 ```bash
