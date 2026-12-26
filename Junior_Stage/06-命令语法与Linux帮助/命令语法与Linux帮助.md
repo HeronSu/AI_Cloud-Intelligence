@@ -83,6 +83,16 @@ Usage: ls [OPTION]... [FILE]...
 Usage: passwd [OPTION...] <accountName>
 ```
 
+- 而fdisk的帮助，查询得到的语法部分参数`<disk>`，表示必需参数。对磁盘分区，是必须要加上磁盘的信息，例如/dev/sda，如果不加，就是缺少参数，命令会提示报错。那对于fdisk -l这样的搭配，又出现了`[<disk>...]`这样的搭配，可以省略
+```bash
+[root@rocky ~]# fdisk --help
+Usage:
+
+ fdisk [options] <disk>         change partition table
+ fdisk [options] -l [<disk>...] list partition table(s)
+```
+
+
 >[!warning]
 >如果无法准确判断是否为可选项，那么就去查看man手册，会更加准确一点
 >```bash
