@@ -86,6 +86,7 @@
 
 笔记本电脑配置192.168.2.xxx IP地址（同网段IP地址），ping通192.168.2.100，通过浏览器访问 [https://192.168.2.100](https://192.168.2.100) 远程管理这台服务器
 
+
 # 镜像版本解释
 
 
@@ -107,7 +108,7 @@
 	- Boot ISO：该ISO镜像大小较小，**必须要在联⽹的环境下安装操作系统**，只引导到安装界面
 	- Minimal ISO：该ISO镜像大小较小，最小化的安装，⽀持离线安装操作系统，**但是⼤部分的常⽤软件都不能安装**
 
-![[Pasted image 20261229192049.png|663]]
+![[Pasted image 20261229192049.png|663]](assets/Pasted%20image%2020261229192049.png)
 
 >[!note]
 >几种文件格式如下
@@ -119,17 +120,17 @@
 
 - 云镜像（Cloud Images）：一般用于云平台的云服务器的镜像，这个不过多介绍，后面会学到
 >文件类型：Rocky-10-GenericCloud-Base.latest.x86_64.qcow2
-![[Pasted image 20261229195330.png|666]]
+![[Pasted image 20261229195330.png|666]](assets/Pasted%20image%2020261229195330.png)
 
 
 - 容器镜像（Docker Imgaes）
 
-![[Pasted image 20261229200155.png|667]]
+![[Pasted image 20261229200155.png|667]](assets/Pasted%20image%2020261229200155.png)
 
 
 - 桌面和工作站版本
 
-![[Pasted image 20261229200256.png|683]]
+![[Pasted image 20261229200256.png|683]](assets/Pasted%20image%2020261229200256.png)
 
 - WSL镜像
 
