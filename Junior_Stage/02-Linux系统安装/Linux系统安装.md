@@ -89,6 +89,57 @@
 # 镜像版本解释
 
 
+>[!tip]
+>在实际安装系统时，一般回到对应发行版本的官网上去下载镜像来进行安装，会存在很多版本类型的镜像，下面做具体解释
+
+- 这里以Rocky Linux为例进行解释，其他发行版本的Linux也类似
+>Rocky Linux官网：[Rocky Linux](https://rockylinux.org/)
+
+- 架构选择
+	- x86_64(AMD/Intel)：目前PC端和服务器主流的CPU架构，Intel和AMD的CPU几乎都是该架构的，最为成熟，最为主流
+	- arrch64(ARM)：以Apple的CPU为主，该CPU架构常用于移动终端设备中，例如手机
+	- ppc64le(PowerPC)： IBM POWER 架构的 64 位小端ABI，主要用于 IBM Power 服务器、企业级数据库等
+	- ricsv64(RISC-V)：适合于嵌入式、开发板等等
+
+
+- 默认镜像（Default Images）：下面显示了三种镜像，依次解释
+	- DVD ISO：该ISO镜像大小最大，几乎包含所有常用命令的软件包，标准的ISO镜像⽂件，**安装Linux系统首选**，支持在离线环境下安装操作系统
+	- Boot ISO：该ISO镜像大小较小，**必须要在联⽹的环境下安装操作系统**，只引导到安装界面
+	- Minimal ISO：该ISO镜像大小较小，最小化的安装，⽀持离线安装操作系统，**但是⼤部分的常⽤软件都不能安装**
+
+![[Pasted image 20261229192049.png|663]]
+
+>[!note]
+>几种文件格式如下
+> - x86_64架构：Rocky-9.8-x86_64-dvd.iso
+> - ARM架构：Rocky-9.8-aarch64-dvd.iso
+> - Boot ISO：Rocky-9.8-x86_64-boot.iso
+> - Minimal ISO：Rocky-9.8-x86_64-minimal.iso
+
+
+- 云镜像（Cloud Images）：一般用于云平台的云服务器的镜像，这个不过多介绍，后面会学到
+>文件类型：Rocky-10-GenericCloud-Base.latest.x86_64.qcow2
+![[Pasted image 20261229195330.png|666]]
+
+
+- 容器镜像（Docker Imgaes）
+
+![[Pasted image 20261229200155.png|667]]
+
+
+- 桌面和工作站版本
+
+![[Pasted image 20261229200256.png|683]]
+
+- WSL镜像
+
+![[Pasted image 20261229200405.png]](assets/Pasted%20image%2020261229200405.png)
+
+
+>[!caution]
+>下载镜像时，需要根据实际场景，下载对应类型的镜像文件
+
+
 
 
 
